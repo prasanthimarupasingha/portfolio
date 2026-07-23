@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dulashani Prasanthima :: whoami</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="net-canvas"></canvas>
+
+<div class="scanline"></div>
+
+<nav id="navbar">
+  <div class="nav-brand">Dulashani Prasanthima<span class="cursor-blink">_</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">whoami</a></li>
+    <li><a href="#education">education</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#achievements">achievements</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+  <div class="hero-inner">
+    <h1 class="hero-title">
+      <span id="typedName" class="typed-name"></span>
+    </h1>
+    <p class="hero-role mono">&gt; Undergraduate — Cyber Security<span class="cursor-blink">_</span></p>
+    <p class="hero-desc">
+      Building, breaking, and securing systems — one line of code at a time.
+      This is my digital perimeter: projects, credentials, and ways to reach me.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">view projects</a>
+      <a href="assets/madumali sandeepani.pdf" class="btn btn-outline" download>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+        download CV
+      </a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="cube-stage">
+      <div class="cube">
+        <div class="face front"><span>&lt;/&gt;</span></div>
+        <div class="face back"><span>SEC</span></div>
+        <div class="face right"><span>0x1F</span></div>
+        <div class="face left"><span>404</span></div>
+        <div class="face top"><span>root</span></div>
+        <div class="face bottom"><span>0101</span></div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="section-head">
+    <p class="tag mono">01 // identity</p>
+    <h2>Who I Am</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-photo">
+      <div class="photo-frame">
+        <img src="assets/profile-photo.jpg" alt="Dulashani Prasanthima" id="profileImg">
+        <div class="photo-glitch" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="about-text">
+      <p>
+        I'm <strong>Dulashani Prasanthima</strong>, an undergraduate exploring the world of
+        <strong>cyber security</strong> — from network defense and ethical hacking to secure
+        software design. I'm drawn to the discipline of thinking like an attacker in order to
+        build like a defender.
+      </p>
+      <p>
+        Outside of coursework, I like taking systems apart to understand how they can fail —
+        and then figuring out how to make them fail safely. I'm currently building my
+        foundations in security fundamentals, scripting, and web development, with the goal of
+        specializing further as I progress through my degree.
+      </p>
+      <div class="stat-row">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label mono">years studying</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="6">0</span>
+          <span class="stat-label mono">projects built</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="100">0</span>
+          <span class="stat-label mono">% curious</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section section-alt">
+  <div class="section-head">
+    <h2>Education</h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date mono">2025 — Present</p>
+        <h3>BSc (Hons) in Cyber Security 
+        <p class="timeline-org">Sri Lanka Technology Campus
+        <p>Core modules: Network Security, Ethical Hacking, Cryptography, Secure Software
+          Development, Digital Forensics, Professional Practice.
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date mono">2020 — 2022</p>
+        <h3>GCE Advanced Level 
+        <p class="timeline-org">Kg/Dehiowita National School 
+        <p>Engineering Technology stream — Science for Technology, Engineering Technology, Information & Communication Technology. 
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-head">
+    <h2>Projects</h2>
+  </div>
+  <div class="project-grid">
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-icon mono">01</span>
+        <div class="project-links">
+          <a href="#" aria-label="GitHub repo">GH</a>
+        </div>
+      </div>
+      <h3>Network Intrusion Detection Demo</h3>
+      <p>A lightweight demo that flags suspicious traffic patterns using rule-based detection.
+      <div class="tag-row">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">Wireshark</span>
+        <span class="tech-tag">Networking</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-icon mono">02</span>
+        <div class="project-links">
+          <a href="#" aria-label="GitHub repo">GH</a>
+        </div>
+      </div>
+      <h3>Secure Login System</h3>
+      <p>A web login flow implementing password hashing, salting, and basic brute-force protection.
+      <div class="tag-row">
+        <span class="tech-tag">HTML/CSS/JS</span>
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">Auth</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-icon mono">03</span>
+        <div class="project-links">
+          <a href="#" aria-label="GitHub repo">GH</a>
+        </div>
+      </div>
+      <h3>Vulnerability Scanner Script</h3>
+      <p>A CLI tool that scans a target host for common open ports and misconfigurations.
+      <div class="tag-row">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">Sockets</span>
+        <span class="tech-tag">CLI</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <span class="project-icon mono">04</span>
+        <div class="project-links">
+          <a href="#" aria-label="GitHub repo">GH</a>
+        </div>
+      </div>
+      <h3>This Portfolio Website</h3>
+      <p>A dark-themed, security-inspired personal portfolio built from scratch with a
+        canvas network animation, 3D CSS elements, and a built-in chat assistant.</p>
+      <div class="tag-row">
+        <span class="tech-tag">HTML</span>
+        <span class="tech-tag">CSS</span>
+        <span class="tech-tag">JavaScript</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section section-alt">
+  <div class="section-head">
+    <h2>Achievements</h2>
+  </div>
+  <div class="achieve-grid">
+    <div class="achieve-card">
+      <div class="achieve-icon">🏆</div>
+      <h3>Runner-up, University CTF 2025 
+      <p class="mono">Placed 2nd of 40+ teams across web exploitation, cryptography and forensics categories.</p>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-icon">🎖️</div>
+      <h3>TryHackMe — Top 5% Global Ranking
+      <p class="mono">Consistently solving rooms across privilege escalation, web security and Active Directory attacks.</p>
+    </div>
+    <div class="achieve-card">
+      <div class="achieve-icon">📜</div>
+      <h3>Certified in Ethical Hacking Fundamentals
+      <p class="mono">Completed a hands-on course covering reconnaissance, exploitation and reporting methodology.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="section-head">
+    <h2>Get In Touch</h2>
+  </div>
+  <div class="contact-grid">
+    <a class="contact-card" href="mailto:prasanthimarupasingha@gmail.com">
+      <span class="contact-icon">✉</span>
+      <span class="contact-label mono">email</span>
+      <span class="contact-value">prasanthimarupasingha@gmail.com</span>
+    </a>
+    <a class="contact-card" href="https://github.com/prasanthimarupasingha" target="_blank" rel="noopener">
+      <span class="contact-icon">⌥</span>
+      <span class="contact-label mono">github</span>
+      <span class="contact-value">github.com/prasanthimarupasingha</span>
+    </a>
+    <a class="contact-card" href="https://www.linkedin.com/in/dulashani-rupasingha-34855a420?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">
+      <span class="contact-icon">in</span>
+      <span class="contact-label mono">linkedin</span>
+      <span class="contact-value">linkedin.com/in/dulashani_rupasingha</span>
+    </a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p class="mono">&copy; 2026 Dulashani Prasanthima // built with HTML, CSS &amp; JS</p>
+</footer>
+
+<!-- AI CHATBOT WIDGET -->
+<div id="chatbot" class="chatbot">
+  <button id="chatToggle" class="chat-toggle" aria-label="Open chat assistant">
+    <span class="chat-toggle-icon">✦</span>
+  </button>
+  <div id="chatWindow" class="chat-window">
+    <div class="chat-header">
+      <span class="mono">DP_ASSISTANT</span>
+      <button id="chatClose" aria-label="Close chat">✕</button>
+    </div>
+    <div id="chatMessages" class="chat-messages"></div>
+    <form id="chatForm" class="chat-input-row">
+      <input type="text" id="chatInput" placeholder="Ask about my projects, skills, contact..." autocomplete="off">
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
